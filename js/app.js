@@ -537,13 +537,12 @@ function fcView(box) {
     area.innerHTML = `
      <div class="bar" style="margin-top:12px"><i style="width:${Math.round(i / queue.length * 100)}%"></i></div>
      <div class="fc" id="fc"><div class="fc-in"><button class="fc-face fc-front" aria-label="${t('tapFlip')}">${front}<span class="small mute">${t('tapFlip')}</span></button><div class="fc-face fc-back">${back}${sayBtn(say, title)}</div></div></div>
-     <div class="fc-btns"><button class="btn b-bad" data-a="0">${t('again')}</button><button class="btn" data-a="1">${t('hard')}</button><button class="btn b-ok" data-a="2">${t('good')}</button></div>
+     <div class="fc-btns" hidden><button class="btn b-bad" data-a="0">${t('again')}</button><button class="btn" data-a="1">${t('hard')}</button><button class="btn b-ok" data-a="2">${t('good')}</button></div>
      ${prevNote}<div class="row" style="justify-content:center;margin-top:6px">${undoBtn}${it.kind === 'v' ? `<a class="btn small" href="#verb/${encodeURIComponent(it.e.key)}">${t('conjugate')}</a>` : `<a class="btn small" href="#noun/${encodeURIComponent(it.n.id)}">${t('declTable')}</a>`}${starBtn(it.id)}</div>`;
     const fc = $('#fc', area);
-    $('.fc-front', area).onclick = () => { fc.classList.add('flip'); if (S.fcDir === 'pt') speak(say, title); };
+    $('.fc-front', area).onclick = () => { fc.classList.add('flip'); $('.fc-btns', area).hidden = false; if (S.fcDir === 'pt') speak(say, title); };
     $('.fc-btns', area).onclick = e => {
       const b = e.target.closest('[data-a]'); if (!b) return;
-      if (!fc.classList.contains('flip')) { fc.classList.add('flip'); return; }
       const a = +b.dataset.a, prev = srs[it.id] ? {...srs[it.id]} : null, s = srs[it.id] ? {...srs[it.id]} : {b: 0};
       hist.push({i, id: it.id, prev, a, pushed: a === 0});
       delete it.redo;
