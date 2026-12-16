@@ -83,7 +83,7 @@ const Conj = (() => {
     const k2 = /e$/.test(K) ? [K, K + 'st', K, K + 'n', K + 't', K + 'n'] : prt.slice();
     const k1 = [stem + 'e', stem + 'est', stem + 'e', stem + 'en', stem + 'et', stem + 'en'];
     let impDu = e.imp || (needsE(stem) ? stem + 'e' : stem);
-    return {prs, prt, k2, k1, imp: {du: impDu, ihr: prs[4]}, p2: e.p2 || w.p2, aux: e.aux || 'h', weak: !e.prt || /te$/.test(P)};
+    return {prs, prt, k2, k1, imp: {du: impDu, ihr: prs[4]}, p2: e.p2 || w.p2, aux: e.aux || 'h', weak: !e.prt || /te$/.test(P), mixed: !!e.prt && /te$/.test(P) && !/^ge\w+t$/.test(e.p2 || '') ? true : (!!e.prt && /te$/.test(P) && e.k2 && e.k2 !== P)};
   }
 
   function prefixCore(c, pre) {
@@ -200,7 +200,7 @@ const Conj = (() => {
     const stamm = [(refl ? 'sich ' : '') + inf, 'er ' + c.prs[2] + RS + S, 'er ' + c.prt[2] + RS + S, (auxMain === 's' ? 'ist ' : 'hat ') + (refl ? 'sich ' : '') + p2];
     const e = a.entry;
     return {inf: (refl ? 'sich ' : '') + inf, pt: e ? e.pt : '', lvl: e ? e.lvl : '', aux: auxMain, auxAlt, p2, tenses: t, imp, stamm,
-      conf: a.conf, note: a.note, sep, refl, strong: !c.weak, modal: !!c.modal};
+      conf: a.conf, note: a.note, sep, refl, strong: !c.weak, mixed: !!c.mixed, modal: !!c.modal};
   }
 
   function conjugate(input) { return build(analyze(input)); }

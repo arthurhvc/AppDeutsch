@@ -89,6 +89,20 @@ const Wiki = (() => {
         out.push({p: pr, c: cs, refl: !!(prm['refl.'] || prm['refl']), def: def.slice(0, 160), ex: ex ? ex.t : ''});
       }
     }
+    if (!out.length) {
+      // sem marcação: procura da(r)+preposição ou "preposição + etwas/jemand…" nos exemplos e combinações
+      const txt = clean(bsp + '\n' + part('Charakteristische Wortkombinationen'));
+      const DAT = ['aus', 'bei', 'mit', 'nach', 'von', 'zu', 'gegenüber'], AKK = ['durch', 'für', 'gegen', 'ohne', 'um', 'bis'];
+      const found = {};
+      const add = (pr, src) => { pr = pr.toLowerCase(); (found[pr] = found[pr] || []).push(src); };
+      for (const m of txt.matchAll(/\b(?:da|wo)r?(an|auf|aus|bei|für|gegen|in|mit|nach|über|um|unter|von|vor|zu)\b/gi)) add(m[1], m[0]);
+      for (const m of txt.matchAll(new RegExp('\\b(' + PREPS + ')\\s+(etwas|jemanden|jemandem|jemandes|einer Sache|eine Sache)\\b', 'gi'))) add(m[1], m[0]);
+      for (const [pr, srcs] of Object.entries(found)) {
+        const ex = exs.find(e => new RegExp('\\b(?:da|wo)r?' + pr + '\\b|\\b' + pr + '\\s', 'i').test(e.t));
+        const c = DAT.includes(pr) ? 'Dat' : AKK.includes(pr) ? 'Akk' : /jemandem|einer Sache/.test(srcs.join(' ')) ? 'Dat' : /jemanden|eine Sache/.test(srcs.join(' ')) ? 'Akk' : '';
+        out.push({p: pr, c, refl: false, def: '', ex: ex ? ex.t : '', guess: true});
+      }
+    }
     return out;
   }
 

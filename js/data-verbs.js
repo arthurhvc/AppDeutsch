@@ -404,4 +404,389 @@ ver~langen|exigir|B2
 be~stätigen|confirmar|B1
 be~grüßen|cumprimentar|A2
 be~enden|encerrar|B1
+schaffen|conseguir|A2
+senden|enviar, transmitir|B1
+winken|acenar|A2
+be~wegen|mover|A2
+sich be~wegen|mover-se|A2
+ahnen|suspeitar, pressentir|B2
+achten|prestar atenção, respeitar|B1
+ärgern|irritar|B1
+baden|tomar banho (banheira), banhar-se|A2
+basteln|fazer artesanato|A2
+beten|rezar|B1
+blühen|florescer|B1
+bremsen|frear|B2
+buchen|reservar|A1
+bürsten|escovar|B1
+drehen|girar|A2
+drücken|apertar|A2
+eilen|apressar-se|B2||||s
+erben|herdar|B2
+fassen|agarrar, compreender|B2
+fegen|varrer|B1
+fischen|pescar|A2
+fühlen|sentir|A2
+führen|conduzir, liderar|A2
+gähnen|bocejar|B2
+sich ge~wöhnen|acostumar-se|B1
+glänzen|brilhar|B2
+grillen|fazer churrasco|A2
+grüßen|cumprimentar|A2
+gucken|olhar|A2
+hassen|odiar|B1
+heizen|aquecer (ambiente)|B1
+hupen|buzinar|B2
+husten|tossir|A2
+impfen|vacinar|B1
+jagen|caçar|B2
+kämmen|pentear|A2
+kauen|mastigar|B1
+klagen|queixar-se|B2
+klären|esclarecer|B1
+klopfen|bater (na porta)|A2
+kriegen|receber, ganhar (coloquial)|B1
+kühlen|esfriar, refrigerar|B1
+küssen|beijar|A2
+lehnen|apoiar, encostar|B2
+leiten|dirigir, conduzir|B1
+lenken|guiar, dirigir|B2
+liefern|entregar|A2
+loben|elogiar|B1
+lohnen|valer a pena|B1
+meinen|achar, opinar|A1
+mischen|misturar|B1
+nähen|costurar|B1
+nicken|acenar com a cabeça|B1
+nutzen|aproveitar, usar|B1
+ordnen|organizar|B1
+pflanzen|plantar|B1
+pflegen|cuidar|A2
+planen|planejar|A2
+platzen|estourar|B2||||s
+pumpen|bombear|B2
+quälen|atormentar|C1
+sich rasieren|barbear-se|A2
+regeln|regular, resolver|B2
+reichen|bastar, passar (algo)|A2
+reinigen|limpar|B1
+richten|dirigir, ajustar|B2
+rollen|rolar|B1||||sh
+rudern|remar|B2||||sh
+schalten|ligar, trocar a marcha|B2
+schätzen|estimar, valorizar|B1
+schauen|olhar|A1
+schimpfen|xingar, reclamar|B1
+schmerzen|doer|B1
+schmücken|enfeitar|B1
+schnarchen|roncar|B2
+schwitzen|suar|A2
+segeln|velejar|A2||||sh
+senken|baixar, reduzir|C1
+sorgen|cuidar, providenciar|B1
+sparen|economizar|A2
+speichern|salvar (dados)|A2
+spenden|doar|B1
+sperren|bloquear|B2
+spülen|enxaguar, lavar a louça|A2
+starten|partir, iniciar|A2||||sh
+staunen|admirar-se|B2
+stoppen|parar|A2
+strahlen|brilhar, irradiar|B2
+streben|aspirar a|C1
+stürzen|cair, despencar|B2||||s
+tanken|abastecer|A2
+tauchen|mergulhar|B1||||sh
+tauschen|trocar|B1
+testen|testar|A2
+tippen|digitar|A2
+töten|matar|B1
+trainieren|treinar|A2
+trauen|confiar, ousar|B2
+trennen|separar|B1
+turnen|fazer ginástica|B1
+ver~muten|supor|B1
+wachen|vigiar|C1
+wagen|ousar|B2
+wärmen|aquecer|B1
+wecken|acordar (alguém)|A2
+wehen|soprar (vento)|B2
+wischen|limpar (com pano)|A2
+zielen|mirar|C1
+zittern|tremer|B2
+zögern|hesitar|B2
+zweifeln|duvidar|B2
+zaubern|fazer mágica|B2
+akzeptieren|aceitar|B1
+analysieren|analisar|B2
+argumentieren|argumentar|B2
+dekorieren|decorar|B1
+definieren|definir|B2
+demonstrieren|manifestar, demonstrar|B1
+existieren|existir|B2
+funktionieren|funcionar|A2
+garantieren|garantir|B1
+ignorieren|ignorar|B1
+integrieren|integrar|B2
+interessieren|interessar|A2
+investieren|investir|B2
+kontrollieren|controlar|A2
+kopieren|copiar|A2
+kritisieren|criticar|B1
+markieren|marcar|A2
+notieren|anotar|A2
+organisieren|organizar|A2
+produzieren|produzir|B1
+programmieren|programar|B1
+protestieren|protestar|B1
+reagieren|reagir|B1
+recherchieren|pesquisar|B2
+reservieren|reservar|A1
+respektieren|respeitar|B1
+riskieren|arriscar|B1
+sortieren|ordenar, classificar|B2
+spazieren|passear|A2||||s
+transportieren|transportar|B1
+zitieren|citar|B2
+profitieren|lucrar, beneficiar-se|B2
+regieren|governar|B2
+renovieren|reformar|B1
+kommunizieren|comunicar|B1
+motivieren|motivar|B1
+sich konzentrieren|concentrar-se|B1
+präsentieren|apresentar|B1
+be~antragen|solicitar|B1
+be~greifen|compreender|C1||||h
+be~handeln|tratar|B1
+be~kämpfen|combater|B2
+be~lohnen|recompensar|B2
+be~reuen|arrepender-se de|B2
+be~rücksichtigen|considerar|C1
+be~sorgen|providenciar|B1
+be~stimmen|determinar|B1
+sich be~teiligen|participar|B2
+be~tonen|enfatizar|B2
+be~trachten|observar|B2
+be~wahren|conservar|C1
+be~wundern|admirar|B1
+be~zeichnen|designar|B2
+be~ziehen|referir-se, revestir|B2||||h
+ent~decken|descobrir|B1
+ent~fernen|remover|B2
+ent~lassen|demitir|B2||||h
+ent~sprechen|corresponder|B2||||h
+ent~täuschen|decepcionar|B1
+ent~werfen|projetar, esboçar|C1||||h
+ent~ziehen|retirar|C1||||h
+er~fassen|registrar, captar|C1
+er~fordern|exigir|C1
+er~füllen|cumprir, realizar|B1
+er~gänzen|completar|B1
+er~geben|resultar|B2||||h
+er~greifen|agarrar, tomar (medidas)|C1||||h
+er~höhen|aumentar|B2
+er~kranken|adoecer|B2||||s
+er~leben|vivenciar|B1
+er~leichtern|facilitar|B2
+er~mitteln|apurar, investigar|C1
+er~möglichen|possibilitar|B2
+er~neuern|renovar|C1
+er~obern|conquistar|C1
+er~raten|adivinhar|B2||||h
+er~scheinen|aparecer, ser publicado|B2||||s
+er~setzen|substituir|B2
+er~staunen|surpreender|B2
+er~teilen|conceder|C1
+er~trinken|afogar-se|B2||||s
+er~wähnen|mencionar|B1
+er~werben|adquirir|C1||||h
+er~zeugen|gerar, produzir|C1
+er~ziehen|educar|B2||||h
+ge~brauchen|usar|B2
+ge~nehmigen|autorizar|C1
+ge~stehen|confessar|B2||||h
+ver~achten|desprezar|C1
+ver~arbeiten|processar|B2
+ver~bergen|esconder|C1||||h
+ver~brauchen|consumir|B1
+ver~brennen|queimar|B2||||h
+ver~breiten|espalhar|B2
+ver~danken|dever (algo a alguém)|C1
+ver~einbaren|combinar (acordo)|B1
+ver~fügen|dispor de|C1
+ver~geben|dar, perdoar|B2||||h
+ver~gehen|passar (tempo)|B1||||s
+sich ver~halten|comportar-se|B2||||h
+ver~handeln|negociar|B2
+ver~hindern|impedir|B2
+ver~längern|prolongar|B1
+sich ver~laufen|perder-se (a pé)|B1||||h
+ver~legen|adiar, extraviar|B2
+ver~leihen|emprestar, conceder|C1||||h
+ver~letzen|ferir|B1
+sich ver~loben|noivar|B2
+ver~missen|sentir falta|A2
+ver~packen|embalar|B1
+ver~passen|perder (trem, ônibus)|A2
+ver~pflichten|obrigar|C1
+ver~raten|trair, revelar|B2||||h
+ver~sammeln|reunir|B2
+ver~säumen|perder, deixar de|C1
+ver~schlafen|dormir demais|B1||||h
+ver~schreiben|receitar|B1||||h
+ver~sichern|assegurar, segurar|B2
+ver~sorgen|abastecer, cuidar|B2
+ver~stecken|esconder|B1
+ver~stärken|reforçar|C1
+ver~teidigen|defender|B2
+ver~teilen|distribuir|B1
+ver~urteilen|condenar|C1
+ver~wandeln|transformar|B2
+ver~wechseln|confundir|B1
+ver~weigern|recusar|C1
+ver~wenden|utilizar|B1
+ver~wirklichen|realizar, concretizar|C1
+zer~brechen|quebrar (em pedaços)|B2||||sh
+zer~stören|destruir|B1
+miss~verstehen|entender mal|B2||||h
+miss~brauchen|abusar|C1
+über~fallen|assaltar|C1||||h
+über~holen|ultrapassar|B1
+über~lassen|deixar a cargo de|C1||||h
+über~nehmen|assumir|B1||||h
+über~prüfen|verificar|B2
+über~queren|atravessar|B2
+über~reden|convencer|B1
+über~sehen|não perceber|B2||||h
+über~treiben|exagerar|B1||||h
+über~zeugen|convencer|B1
+unter~brechen|interromper|B1||||h
+unter~drücken|reprimir|C1
+unter~nehmen|empreender|B2||||h
+unter~scheiden|distinguir|B2||||h
+unter~stützen|apoiar|B1
+unter~suchen|examinar|B1
+wider~sprechen|contradizer|B2||||h
+hinter~lassen|deixar (recado, herança)|B2||||h
+ab+biegen|virar (numa rua)|A2||||s
+ab+brechen|interromper, cancelar|B2||||h
+ab+hängen|depender|B1||||h
+ab+laufen|expirar, transcorrer|B2||||s
+ab+reisen|partir (de viagem)|A2||||s
+ab+sagen|cancelar|A2
+ab+schaffen|abolir|C1
+ab+schicken|enviar|B1
+ab+stimmen|votar|B2
+ab+trocknen|secar (a louça)|A2
+ab+ziehen|deduzir|C1||||h
+an+fassen|tocar|B1
+an+geben|indicar, exibir-se|B1||||h
+an+halten|parar|B1||||h
+an+klicken|clicar|A2
+an+legen|aplicar, criar|B2
+an+nehmen|aceitar, supor|B1||||h
+an+passen|adaptar|B2
+an+probieren|provar (roupa)|A2
+an+schalten|ligar|A2
+an+schauen|olhar para|A2
+an+schließen|conectar|B1||||h
+an+sprechen|abordar|B1||||h
+an+stellen|contratar, ligar|B2
+sich an+strengen|esforçar-se|B1
+an+treten|iniciar, assumir|C1||||h
+an+zünden|acender|B1
+auf+bauen|montar|B1
+auf+fallen|chamar atenção|B1||||s
+auf+geben|desistir, despachar|A2||||h
+auf+halten|deter|C1||||h
+auf+heben|guardar, levantar|B1||||h
+auf+laden|carregar (bateria)|A2||||h
+auf+legen|desligar (o telefone)|A2
+auf+nehmen|gravar, acolher|B1||||h
+sich auf+regen|irritar-se|B1
+auf+treten|apresentar-se, ocorrer|B2||||s
+auf+tauchen|surgir|B2||||s
+aus+bilden|formar (profissionalmente)|B1
+aus+drücken|expressar|B1
+aus+fallen|ser cancelado|A2||||s
+aus+halten|aguentar|B1||||h
+aus+kommen|virar-se, dar-se bem|B2||||s
+aus+leihen|emprestar|A2||||h
+aus+nutzen|aproveitar|B2
+aus+probieren|experimentar|A2
+aus+reichen|ser suficiente|B1
+aus+rechnen|calcular|B1
+sich aus+ruhen|descansar|A2
+aus+schalten|desligar|A2
+aus+sprechen|pronunciar|A2||||h
+aus+suchen|escolher|A2
+aus+tauschen|trocar|B1
+aus+wandern|emigrar|B1||||s
+aus+zeichnen|premiar|C1
+bei+bringen|ensinar|B1||||h
+bei+tragen|contribuir|B2||||h
+durch+führen|realizar, executar|B2
+durch+fallen|ser reprovado|B1||||s
+durch+halten|aguentar até o fim|B2||||h
+durch+lesen|ler até o fim|B1||||h
+ein+fallen|ocorrer (uma ideia)|A2||||s
+ein+führen|introduzir|B2
+ein+halten|cumprir|C1||||h
+ein+holen|alcançar, obter|C1
+ein+nehmen|tomar (remédio)|B1||||h
+ein+reichen|entregar (documento)|B2
+ein+schalten|ligar|A2
+ein+schränken|restringir|C1
+ein+stellen|contratar, ajustar|B1
+ein+tragen|registrar|B1||||h
+ein+treten|entrar|B2||||s
+ein+wandern|imigrar|B1||||s
+ein+werfen|pôr (carta), jogar dentro|B1||||h
+ein+zahlen|depositar|B1
+fest+halten|segurar|C1||||h
+fest+legen|fixar, determinar|B2
+fort+setzen|continuar|C1
+her+kommen|vir (de)|A2||||s
+hin+weisen|indicar, chamar atenção|B2||||h
+hinzu+fügen|acrescentar|B2
+los+fahren|partir (veículo)|A2||||s
+los+lassen|soltar|B2||||h
+mit+arbeiten|colaborar|B1
+mit+teilen|comunicar|B1
+mit+spielen|jogar junto|A2
+nach+fragen|informar-se|B1
+nach+holen|recuperar (o atraso)|C1
+nach+schlagen|consultar (num livro)|B1||||h
+nach+sehen|verificar|B1||||h
+um+bringen|matar|B2||||h
+um+drehen|virar|B1
+um+gehen|lidar com|B1||||s
+um+tauschen|trocar (produto)|A2
+vor+lesen|ler em voz alta|A2||||h
+sich vor+nehmen|propor-se|B2||||h
+vor+werfen|acusar, censurar|C1||||h
+vor+ziehen|preferir|B2||||h
+vorbei+kommen|passar (para visitar)|A2||||s
+weg+fahren|partir, viajar|A2||||s
+weg+werfen|jogar fora|A2||||h
+weiter+gehen|continuar|A2||||s
+zu+lassen|permitir|C1||||h
+zu+sagen|aceitar (convite)|B1
+zu+schauen|assistir|B1
+zurück+rufen|ligar de volta|A2||||h
+zusammen+arbeiten|colaborar|B1
+zusammen+hängen|estar relacionado|B2||||h
+spazieren+gehen|passear|A1||||s
+heraus+finden|descobrir|B1||||h
+herein+kommen|entrar|A2||||s
+hinaus+gehen|sair|B1||||s
+erwägen|ponderar|C1||erwog|erwogen|h|erwöge|
+misslingen|fracassar|C1||misslang|misslungen|s|misslänge|
+ringen|lutar|B2||rang|gerungen|h|ränge|
+reiben|esfregar|B2||rieb|gerieben|h|riebe|
+kneifen|beliscar|B2||kniff|gekniffen|h|kniffe|
+schwingen|balançar|B2||schwang|geschwungen|h|schwänge|
+weichen|ceder, desviar|C1||wich|gewichen|s|wiche|
+schreiten|caminhar a passos|C1||schritt|geschritten|s|schritte|
+emp~fangen|receber, recepcionar|B1||||h
 `;

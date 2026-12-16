@@ -23,7 +23,7 @@ Configurações → Acessibilidade → Saída de texto para fala → mecanismo d
 
 ## Atualizar o app depois
 
-Substitua os arquivos no GitHub e mude a linha `const VERSION = 'deutsch-v1.1.0';` no `sw.js` (por exemplo para `v1.1.1`). Na próxima abertura com internet o celular baixa a versão nova.
+Substitua os arquivos no GitHub e mude a linha `const VERSION = 'deutsch-v1.2.0';` no `sw.js` (por exemplo para `v1.2.1`). Na próxima abertura com internet o celular baixa a versão nova.
 
 ## Fontes
 

@@ -8,7 +8,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem('app.' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem('app.' + k, JSON.stringify(v)); } catch (e) {} }
 };
-const S = Object.assign({lang: 'pt', level: 'B1', all: false, online: true, recorded: true, voice: '', rate: 0.9, fcDeck: 'verb', fcDir: 'de', quiz: ['gender', 'case', 'adj', 'conj', 'perf']}, store.get('settings', {}));
+const S = Object.assign({lang: 'pt', level: 'B1', all: false, online: true, recorded: true, voice: '', rate: 0.9, fcDeck: 'verb', fcDir: 'de', fcSize: 30, quiz: ['gender', 'case', 'adj', 'conj', 'perf']}, store.get('settings', {}));
 const saveS = () => store.set('settings', S);
 const fav = new Set(store.get('fav', []));
 const saveFav = () => store.set('fav', [...fav]);
@@ -50,14 +50,14 @@ const T = {
     about: 'Sobre', aboutTxt: 'Dados online: Wiktionary (de.wiktionary.org), licença CC BY-SA 4.0. Pronúncias: Wikimedia Commons, licença indicada em cada arquivo. Funciona offline depois da primeira abertura.',
     install: 'Instalar o app', installed: 'App instalado',
     fc: 'Flashcards', quiz: 'Quiz', deckVerb: 'Verbos', deckNoun: 'Substantivos', deckFav: 'Favoritos',
-    dirDe: 'Alemão → Português', dirPt: 'Português → Alemão', tapFlip: 'Toque para virar', again: 'Errei', hard: 'Difícil', good: 'Acertei',
+    dirDe: 'Alemão → Português', undo: 'Voltar', prevAns: 'Você tinha marcado', fcMore: 'Mais cards', fcSize: 'Cards por sessão de flashcards', fcSizeS: 'Revisões pendentes entram primeiro', allCards: 'Todos', dirPt: 'Português → Alemão', tapFlip: 'Toque para virar', again: 'Errei', hard: 'Difícil', good: 'Acertei',
     sNew: 'novos', sDue: 'para revisar', sKnown: 'dominados', fcDone: 'Nada para revisar agora. Volte amanhã ou mude o baralho.', fcEmpty: 'Este baralho está vazio. Marque palavras com ★ para criar seus favoritos.',
     qGender: 'Artigo', qCase: 'Casos', qAdj: 'Adjetivos', qConj: 'Conjugação', qPerf: 'Perfekt',
     qStart: 'Começar', qNext: 'Próxima', qAgain: 'Nova rodada', qScore: 'Você acertou', qOf: 'de',
     qWhichArt: 'Qual é o artigo?', qFill: 'Complete', qEnd: 'Qual terminação?', qWhichForm: 'Qual é a forma correta?', qPerfQ: 'Perfekt (er/sie/es):',
     right: 'Certo!', wrong: 'Errado.', level_: 'Nível', favAdd: 'Adicionado aos favoritos', favDel: 'Removido dos favoritos',
     noAudio: 'Não há voz alemã instalada neste aparelho.', tapRow: 'Toque numa linha para ouvir.', back: 'Voltar',
-    sgl: 'Singular', custom: 'Outro (digite e escolha o gênero)', gender: 'Gênero', preps: 'Com preposição', prepSrc: 'Definições e exemplos em alemão do Wiktionary (CC BY-SA). Toque no exemplo para ouvir.'
+    sgl: 'Singular', custom: 'Outro (digite e escolha o gênero)', gender: 'Gênero', preps: 'Com preposição', prepGuess: 'Caso não indicado: veja o exemplo.', prepSrc: 'Definições e exemplos em alemão do Wiktionary (CC BY-SA). Toque no exemplo para ouvir.'
   },
   de: {
     tabDecl: 'Tabellen', tabVerb: 'Verben', tabStruct: 'Satzbau', tabExtra: 'Extras', tabTrain: 'Üben',
@@ -86,14 +86,14 @@ const T = {
     about: 'Über', aboutTxt: 'Online-Daten: Wiktionary (de.wiktionary.org), Lizenz CC BY-SA 4.0. Aussprache: Wikimedia Commons, Lizenz je Datei. Funktioniert nach dem ersten Öffnen offline.',
     install: 'App installieren', installed: 'App installiert',
     fc: 'Karteikarten', quiz: 'Quiz', deckVerb: 'Verben', deckNoun: 'Nomen', deckFav: 'Favoriten',
-    dirDe: 'Deutsch → Portugiesisch', dirPt: 'Portugiesisch → Deutsch', tapFlip: 'Zum Umdrehen tippen', again: 'Falsch', hard: 'Schwer', good: 'Gewusst',
+    dirDe: 'Deutsch → Portugiesisch', undo: 'Zurück', prevAns: 'Vorher markiert', fcMore: 'Weitere Karten', fcSize: 'Karten pro Lerneinheit', fcSizeS: 'Fällige Wiederholungen kommen zuerst', allCards: 'Alle', dirPt: 'Portugiesisch → Deutsch', tapFlip: 'Zum Umdrehen tippen', again: 'Falsch', hard: 'Schwer', good: 'Gewusst',
     sNew: 'neu', sDue: 'fällig', sKnown: 'gelernt', fcDone: 'Gerade nichts fällig. Komm morgen wieder oder wechsle den Stapel.', fcEmpty: 'Dieser Stapel ist leer. Markiere Wörter mit ★.',
     qGender: 'Artikel', qCase: 'Fälle', qAdj: 'Adjektive', qConj: 'Konjugation', qPerf: 'Perfekt',
     qStart: 'Start', qNext: 'Weiter', qAgain: 'Neue Runde', qScore: 'Richtig:', qOf: 'von',
     qWhichArt: 'Welcher Artikel?', qFill: 'Ergänze', qEnd: 'Welche Endung?', qWhichForm: 'Welche Form ist richtig?', qPerfQ: 'Perfekt (er/sie/es):',
     right: 'Richtig!', wrong: 'Falsch.', level_: 'Niveau', favAdd: 'Zu Favoriten hinzugefügt', favDel: 'Aus Favoriten entfernt',
     noAudio: 'Keine deutsche Stimme installiert.', tapRow: 'Zeile antippen zum Anhören.', back: 'Zurück',
-    sgl: 'Singular', custom: 'Anderes (eingeben und Genus wählen)', gender: 'Genus', preps: 'Mit Präposition', prepSrc: 'Bedeutungen und Beispiele aus dem Wiktionary (CC BY-SA). Beispiel antippen zum Anhören.'
+    sgl: 'Singular', custom: 'Anderes (eingeben und Genus wählen)', gender: 'Genus', preps: 'Mit Präposition', prepGuess: 'Kasus nicht angegeben: siehe Beispiel.', prepSrc: 'Bedeutungen und Beispiele aus dem Wiktionary (CC BY-SA). Beispiel antippen zum Anhören.'
   }
 };
 const t = k => T[S.lang][k] ?? T.pt[k] ?? k;
@@ -249,7 +249,7 @@ function prepHTML(inf, wk) {
   const chip = (p, c) => `<b class="c-${caseCls(c)}" style="color:var(--c,var(--ink))">${esc(p)}${c ? ' + ' + esc(c) : ''}</b>`;
   let h = `<h3>${t('preps')}</h3><div class="terms">`;
   h += local.map(x => `<div data-say="${esc((x.refl ? 'sich ' : '') + key + ' ' + x.txt.split(' ')[0])}"><b>${esc((x.refl ? 'sich ' : '') + key)} ${esc(x.txt)}</b>${L(x.gloss) ? `<span>${esc(L(x.gloss))}</span>` : ''}</div>`).join('');
-  h += online.map(x => `<div>${x.refl ? 'sich ' : ''}${esc(key)} ${chip(x.p, x.c)}<span style="flex-basis:100%">${esc(x.def)}</span>${x.ex ? `<span style="flex-basis:100%;font-style:italic;cursor:pointer" data-say="${esc(x.ex)}">„${esc(x.ex)}“</span>` : ''}</div>`).join('');
+  h += online.map(x => `<div>${x.refl ? 'sich ' : ''}${esc(key)} ${chip(x.p, x.c)}${x.def ? `<span style="flex-basis:100%">${esc(x.def)}</span>` : ''}${x.guess && !x.c ? `<span style="flex-basis:100%">${t('prepGuess')}</span>` : ''}${x.ex ? `<span style="flex-basis:100%;font-style:italic;cursor:pointer" data-say="${esc(x.ex)}">„${esc(x.ex)}“</span>` : ''}</div>`).join('');
   h += `</div>${online.length ? `<p class="small mute">${t('prepSrc')}</p>` : ''}`;
   return h;
 }
@@ -257,7 +257,7 @@ let verbFilter = 'all';
 const wikiVerb = {};
 function verbBadges(r) {
   const b = [];
-  b.push(r.modal ? t('modal') : r.strong ? t('strong') : t('weak'));
+  b.push(r.modal ? t('modal') : r.mixed ? t('mixed') : r.strong ? t('strong') : t('weak'));
   if (r.sep) b.push(t('sep'));
   if (r.refl) b.push(t('refl'));
   return b.map(x => `<span class="badge">${esc(x)}</span>`).join(' ');
@@ -437,6 +437,7 @@ function openSettings() {
   openSheet(t('settings'), `
    <div class="set"><label>${t('lang')}</label>${seg('lang', [['pt', 'Português'], ['de', 'Deutsch']], S.lang)}</div>
    <div class="set" style="display:block"><label>${t('level')}<span class="s">${t('levelS')}</span></label><div style="margin-top:8px">${seg('level', LVLS.map(l => [l, l]), S.level)}</div></div>
+   <div class="set" style="display:block"><label>${t('fcSize')}<span class="s">${t('fcSizeS')}</span></label><div style="margin-top:8px">${seg('fcSize', [[15, '15'], [30, '30'], [50, '50'], [100, '100'], [0, t('allCards')]], S.fcSize)}</div></div>
    <div class="set"><label for="sAll">${t('showAll')}<span class="s">${t('showAllS')}</span></label><input type="checkbox" class="sw" id="sAll" ${S.all ? 'checked' : ''}></div>
    <div class="set" style="display:block"><label>${t('voice')}<span class="s">${t('voiceS')}</span></label>
      ${vs.length ? `<div class="row" style="margin-top:8px"><select class="input grow" id="sVoice">${vs.map(v => `<option value="${esc(v.voiceURI)}" ${v.voiceURI === S.voice ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select><button class="btn" id="sTest">${t('test')}</button></div>` : `<p class="small warn card">${t('noVoice')}</p><button class="btn small" id="sTest">${t('test')}</button>`}
@@ -446,12 +447,12 @@ function openSettings() {
    ${installEvt ? `<div class="set"><button class="btn pri" id="sInstall">${t('install')}</button></div>` : ''}
    <h3>${t('data')}</h3>
    <div class="row"><button class="btn small" id="sReset">${t('resetFc')}</button><button class="btn small" id="sCache">${t('clearCache')}</button></div>
-   <h3>${t('about')}</h3><p class="small mute">${t('aboutTxt')}</p><p class="small mute">v1.0 · ${Conj.LIST.length} verbos · ${Decl.NOUNS.length} substantivos</p>`);
+   <h3>${t('about')}</h3><p class="small mute">${t('aboutTxt')}</p><p class="small mute">v1.2 · ${Conj.LIST.length} verbos · ${Decl.NOUNS.length} substantivos</p>`);
   const body = $('#sheetBody');
   body.onclick = e => {
     const b = e.target.closest('[data-seg] [data-v]');
     if (b) {
-      const name = b.closest('[data-seg]').dataset.seg; S[name] = b.dataset.v; saveS();
+      const name = b.closest('[data-seg]').dataset.seg; S[name] = name === 'fcSize' ? +b.dataset.v : b.dataset.v; saveS();
       $$('button', b.parentNode).forEach(x => x.setAttribute('aria-pressed', x === b));
       if (name === 'lang') { applyLang(); openSettings(); }
       route();
@@ -495,7 +496,9 @@ function fcView(box) {
   const known = items.filter(x => srs[x.id] && srs[x.id].b >= 4).length;
   const lvOf = x => LVLS.indexOf((x.e || x.n).lvl || 'A1');
   const freshSorted = shuffle(fresh).sort((a, b) => lvOf(a) - lvOf(b));
-  const queue = [...shuffle(due), ...freshSorted.slice(0, Math.max(0, 15 - due.length))];
+  const size = +S.fcSize || Infinity;
+  const queue = [...shuffle(due).slice(0, size), ...freshSorted.slice(0, Math.max(0, size - due.length))];
+  const hist = [];
   box.innerHTML = `
    <div class="chips">${[['verb', t('deckVerb')], ['noun', t('deckNoun')], ['fav', t('deckFav')]].map(([k, n]) => `<button class="chip" data-deck="${k}" aria-pressed="${k === S.fcDeck}">${n}</button>`).join('')}</div>
    <div class="chips">${[['de', t('dirDe')], ['pt', t('dirPt')]].map(([k, n]) => `<button class="chip" data-dir="${k}" aria-pressed="${k === S.fcDir}">${n}</button>`).join('')}</div>
@@ -510,7 +513,13 @@ function fcView(box) {
   if (!items.length) { area.innerHTML = `<p class="card mute">${t('fcEmpty')}</p>`; return; }
   let i = 0;
   const show = () => {
-    if (i >= queue.length) { area.innerHTML = `<p class="card mute">${t('fcDone')}</p>`; return; }
+    const undoBtn = hist.length ? `<button class="btn" id="fcUndo">↶ ${t('undo')}</button>` : '';
+    if (i >= queue.length) {
+      area.innerHTML = `<p class="card mute">${t('fcDone')}</p><div class="row" style="justify-content:center">${undoBtn}<button class="btn pri" id="fcMore">${t('fcMore')}</button></div>`;
+      const u = $('#fcUndo', area); if (u) u.onclick = undo;
+      $('#fcMore', area).onclick = () => fcView(box);
+      return;
+    }
     const it = queue[i];
     let de, pt, sub, say, title;
     if (it.kind === 'v') {
@@ -521,25 +530,38 @@ function fcView(box) {
       de = `<span class="g-${n.g}">${a}</span> ${esc(n.w)}`; pt = esc(n.pt);
       sub = n.g === 'p' ? t('onlyPlural') : n.pl ? `${t('plural')}: die ${esc(n.pl)}` : t('noPlural'); say = a + ' ' + n.w; title = n.w;
     }
+    const ANS = [t('again'), t('hard'), t('good')];
+    const prevNote = it.redo != null ? `<p class="small mute" style="text-align:center;margin:8px 0 0">${t('prevAns')}: <b>${ANS[it.redo]}</b></p>` : '';
     const front = S.fcDir === 'de' ? `<div class="fc-word">${de}</div>` : `<div class="fc-word">${pt}</div>`;
     const back = S.fcDir === 'de' ? `<div class="fc-word">${pt}</div><div class="fc-sub">${de}</div><div class="fc-sub small">${sub}</div>` : `<div class="fc-word">${de}</div><div class="fc-sub small">${sub}</div>`;
     area.innerHTML = `
      <div class="bar" style="margin-top:12px"><i style="width:${Math.round(i / queue.length * 100)}%"></i></div>
      <div class="fc" id="fc"><div class="fc-in"><button class="fc-face fc-front" aria-label="${t('tapFlip')}">${front}<span class="small mute">${t('tapFlip')}</span></button><div class="fc-face fc-back">${back}${sayBtn(say, title)}</div></div></div>
      <div class="fc-btns"><button class="btn b-bad" data-a="0">${t('again')}</button><button class="btn" data-a="1">${t('hard')}</button><button class="btn b-ok" data-a="2">${t('good')}</button></div>
-     <div class="row" style="justify-content:center;margin-top:6px">${it.kind === 'v' ? `<a class="btn small" href="#verb/${encodeURIComponent(it.e.key)}">${t('conjugate')}</a>` : `<a class="btn small" href="#noun/${encodeURIComponent(it.n.id)}">${t('declTable')}</a>`}${starBtn(it.id)}</div>`;
+     ${prevNote}<div class="row" style="justify-content:center;margin-top:6px">${undoBtn}${it.kind === 'v' ? `<a class="btn small" href="#verb/${encodeURIComponent(it.e.key)}">${t('conjugate')}</a>` : `<a class="btn small" href="#noun/${encodeURIComponent(it.n.id)}">${t('declTable')}</a>`}${starBtn(it.id)}</div>`;
     const fc = $('#fc', area);
     $('.fc-front', area).onclick = () => { fc.classList.add('flip'); if (S.fcDir === 'pt') speak(say, title); };
     $('.fc-btns', area).onclick = e => {
       const b = e.target.closest('[data-a]'); if (!b) return;
       if (!fc.classList.contains('flip')) { fc.classList.add('flip'); return; }
-      const a = +b.dataset.a, s = srs[it.id] || {b: 0};
+      const a = +b.dataset.a, prev = srs[it.id] ? {...srs[it.id]} : null, s = srs[it.id] ? {...srs[it.id]} : {b: 0};
+      hist.push({i, id: it.id, prev, a, pushed: a === 0});
+      delete it.redo;
       if (a === 0) { s.b = 1; s.d = today(); queue.push(it); }
       else if (a === 1) { s.b = Math.max(1, s.b); s.d = addDays(1); }
       else { s.b = Math.min(5, (s.b || 0) + 1); s.d = addDays(BOX_DAYS[s.b]); }
       srs[it.id] = s; saveSrs(); i++; show();
     };
+    const u = $('#fcUndo', area); if (u) u.onclick = undo;
   };
+  function undo() {
+    const h = hist.pop(); if (!h) return;
+    if (h.pushed) queue.pop();
+    if (h.prev) srs[h.id] = h.prev; else delete srs[h.id];
+    saveSrs();
+    i = h.i; queue[i].redo = h.a;
+    show();
+  }
   show();
 }
 

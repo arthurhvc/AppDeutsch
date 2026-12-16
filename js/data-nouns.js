@@ -403,4 +403,583 @@ m|Frieden|-|paz|B1
 f|Zukunft|-|futuro|A2
 f|Vergangenheit|-|passado|B1
 f|Gegenwart|-|presente (tempo)|B1
+m|Verkäufer|Verkäufer|vendedor|A1
+f|Verkäuferin|Verkäuferinnen|vendedora|A1
+m|Kellner|Kellner|garçom|A1
+f|Kellnerin|Kellnerinnen|garçonete|A1
+m|Koch|Köche|cozinheiro|A1
+f|Köchin|Köchinnen|cozinheira|A1
+m|Ingenieur|Ingenieure|engenheiro|A2
+m|Krankenpfleger|Krankenpfleger|enfermeiro|A2
+f|Krankenschwester|Krankenschwestern|enfermeira|A2
+m|Friseur|Friseure|cabeleireiro|A2
+m|Bäcker|Bäcker|padeiro|A1
+m|Mechaniker|Mechaniker|mecânico|A2
+m|Anwalt|Anwälte|advogado|B1
+m|Richter|Richter|juiz|B2
+m|Fahrer|Fahrer|motorista|A1
+m|Pilot|Piloten|piloto|A2|n
+m|Soldat|Soldaten|soldado|B1|n
+m|Journalist|Journalisten|jornalista|B1|n
+m|Architekt|Architekten|arquiteto|B1|n
+m|Präsident|Präsidenten|presidente|B1|n
+m|Kandidat|Kandidaten|candidato|B2|n
+m|Bauer|Bauern|agricultor|A2|n:Bauern
+m|Handwerker|Handwerker|artesão, técnico|A2
+m|Schüler|Schüler|aluno (escola)|A1
+f|Schülerin|Schülerinnen|aluna (escola)|A1
+f|Studentin|Studentinnen|estudante (mulher)|A1
+m|Professor|Professoren|professor (universidade)|A2
+m|Direktor|Direktoren|diretor|B1
+m|Mitarbeiter|Mitarbeiter|funcionário|A2
+m|Arbeitgeber|Arbeitgeber|empregador|B1
+m|Arbeitnehmer|Arbeitnehmer|empregado, trabalhador|B1
+m|Rentner|Rentner|aposentado|B1
+m|Bürger|Bürger|cidadão|B1
+m|Ausländer|Ausländer|estrangeiro|A2
+m|Einwohner|Einwohner|habitante|B1
+m|Partner|Partner|parceiro|A2
+f|Partnerin|Partnerinnen|parceira|A2
+m|Ehemann|Ehemänner|marido|A2
+f|Ehefrau|Ehefrauen|esposa|A2
+m|Enkel|Enkel|neto|A2
+f|Enkelin|Enkelinnen|neta|A2
+m|Cousin|Cousins|primo|A2
+f|Cousine|Cousinen|prima|A2
+m|Neffe|Neffen|sobrinho|B1|n
+f|Nichte|Nichten|sobrinha|B1
+m|Zwilling|Zwillinge|gêmeo|B1
+f|Hochzeit|Hochzeiten|casamento|A2
+f|Ehe|Ehen|matrimônio|B1
+f|Beziehung|Beziehungen|relacionamento|B1
+f|Freundschaft|Freundschaften|amizade|A2
+m|Besuch|Besuche|visita|A2
+m|Besucher|Besucher|visitante|B1
+p|Leute|Leute|pessoas|A1
+p|Geschwister|Geschwister|irmãos|A1
+n|Lebensmittel|Lebensmittel|alimento|A2
+f|Birne|Birnen|pera|A1
+f|Erdbeere|Erdbeeren|morango|A1
+f|Zitrone|Zitronen|limão|A1
+f|Kirsche|Kirschen|cereja|A2
+f|Traube|Trauben|uva|A2
+f|Ananas|Ananas|abacaxi|A2
+f|Karotte|Karotten|cenoura|A1
+f|Gurke|Gurken|pepino|A1
+m|Paprika|Paprikas|pimentão|A1
+m|Knoblauch|-|alho|A2
+f|Bohne|Bohnen|feijão|A2
+f|Erbse|Erbsen|ervilha|B1
+m|Pilz|Pilze|cogumelo|A2
+m|Kohl|-|repolho|B1
+m|Spinat|-|espinafre|B1
+n|Mehl|-|farinha|A2
+n|Öl|Öle|óleo|A2
+m|Essig|-|vinagre|B1
+m|Honig|-|mel|A2
+f|Marmelade|Marmeladen|geleia|A1
+m|Joghurt|Joghurts|iogurte|A1
+f|Sahne|-|creme de leite|A2
+m|Quark|-|quark (queijo fresco)|A2
+m|Schinken|Schinken|presunto|A1
+n|Steak|Steaks|bife|A2
+n|Rindfleisch|-|carne bovina|A2
+n|Schweinefleisch|-|carne de porco|A2
+f|Pizza|Pizzas|pizza|A1
+n|Sandwich|Sandwiches|sanduíche|A1
+f|Soße|Soßen|molho|A2
+m|Senf|-|mostarda|A2
+m|Keks|Kekse|biscoito|A2
+f|Torte|Torten|torta|A2
+m|Nachtisch|Nachtische|sobremesa|A2
+f|Vorspeise|Vorspeisen|entrada (prato)|A2
+f|Hauptspeise|Hauptspeisen|prato principal|A2
+f|Mahlzeit|Mahlzeiten|refeição|B1
+f|Limonade|Limonaden|refrigerante, limonada|A1
+m|Sekt|Sekte|espumante|B1
+f|Dose|Dosen|lata|A2
+f|Packung|Packungen|embalagem|A2
+n|Kilo|Kilos|quilo|A1
+m|Liter|Liter|litro|A1
+n|Stück|Stücke|pedaço|A1
+f|Scheibe|Scheiben|fatia|A2
+m|Topf|Töpfe|panela|A2
+f|Pfanne|Pfannen|frigideira|A2
+f|Schüssel|Schüsseln|tigela|B1
+f|Zutat|Zutaten|ingrediente|B1
+m|Geschmack|-|sabor, gosto|B1
+m|Hunger|-|fome|A1
+m|Durst|-|sede|A1
+f|Kantine|Kantinen|refeitório|A2
+f|Bar|Bars|bar|A2
+n|Café|Cafés|café (lugar)|A1
+f|Kneipe|Kneipen|bar, boteco|A2
+m|Imbiss|Imbisse|lanchonete|A2
+m|Haushalt|Haushalte|lar, tarefas domésticas|B1
+m|Müll|-|lixo|A2
+m|Mülleimer|Mülleimer|lixeira|A2
+f|Dusche|Duschen|chuveiro|A1
+f|Badewanne|Badewannen|banheira|A2
+f|Toilette|Toiletten|banheiro, vaso sanitário|A1
+n|Waschbecken|Waschbecken|pia (banheiro)|A2
+n|Handtuch|Handtücher|toalha|A2
+f|Seife|Seifen|sabonete|A2
+f|Zahnbürste|Zahnbürsten|escova de dentes|A2
+m|Kamm|Kämme|pente|B1
+n|Kissen|Kissen|almofada, travesseiro|A2
+m|Vorhang|Vorhänge|cortina|B1
+f|Steckdose|Steckdosen|tomada|B1
+m|Stecker|Stecker|plugue|B1
+n|Kabel|Kabel|cabo|A2
+m|Akku|Akkus|bateria (recarregável)|A2
+f|Batterie|Batterien|pilha, bateria|A2
+m|Wecker|Wecker|despertador|A1
+n|Radio|Radios|rádio|A1
+f|Kamera|Kameras|câmera|A1
+m|Drucker|Drucker|impressora|A2
+f|Maus|Mäuse|rato, mouse|A2
+f|Tastatur|Tastaturen|teclado|A2
+m|Bildschirm|Bildschirme|tela|A2
+n|Internet|-|internet|A1
+f|Webseite|Webseiten|site|A2
+n|Passwort|Passwörter|senha|A2
+f|Datei|Dateien|arquivo|A2
+n|Programm|Programme|programa|A2
+f|App|Apps|aplicativo|A1
+n|Gerät|Geräte|aparelho|A2
+f|Maschine|Maschinen|máquina|A2
+n|Werkzeug|Werkzeuge|ferramenta|B1
+m|Hammer|Hämmer|martelo|B1
+f|Schere|Scheren|tesoura|A2
+m|Kleber|Kleber|cola|B1
+f|Kerze|Kerzen|vela|A2
+f|Vase|Vasen|vaso|A2
+m|Nagel|Nägel|prego, unha|B1
+f|Leiter|Leitern|escada (portátil)|B1
+m|Eimer|Eimer|balde|B1
+m|Besen|Besen|vassoura|B1
+m|Staubsauger|Staubsauger|aspirador de pó|A2
+n|Licht|Lichter|luz|A1
+p|Möbel|Möbel|móveis|A2
+m|Sessel|Sessel|poltrona|A2
+m|Schreibtisch|Schreibtische|escrivaninha|A1
+f|Kommode|Kommoden|cômoda|B1
+f|Garage|Garagen|garagem|A2
+m|Hof|Höfe|pátio|B1
+m|Zaun|Zäune|cerca|B1
+n|Erdgeschoss|Erdgeschosse|térreo|A2
+f|Etage|Etagen|andar|A2
+m|Flur|Flure|corredor|A2
+m|Eingang|Eingänge|entrada|A2
+m|Ausgang|Ausgänge|saída|A2
+f|Klingel|Klingeln|campainha|A2
+m|Briefkasten|Briefkästen|caixa de correio|A2
+m|Vermieter|Vermieter|locador|B1
+m|Mieter|Mieter|inquilino|B1
+p|Nebenkosten|Nebenkosten|despesas extras (aluguel)|B1
+f|Kaution|Kautionen|caução|B1
+m|Umzug|Umzüge|mudança|A2
+f|Autobahn|Autobahnen|rodovia|A2
+m|Parkplatz|Parkplätze|estacionamento|A2
+m|Stau|Staus|engarrafamento|A2
+m|Verkehr|-|trânsito|A2
+f|Tankstelle|Tankstellen|posto de gasolina|A2
+m|Führerschein|Führerscheine|carteira de motorista|A2
+f|Reparatur|Reparaturen|conserto|B1
+f|Werkstatt|Werkstätten|oficina|B1
+m|Reifen|Reifen|pneu|B1
+n|Motorrad|Motorräder|moto|A2
+m|Lastwagen|Lastwagen|caminhão|B1
+m|Hafen|Häfen|porto|B1
+f|Grenze|Grenzen|fronteira|B1
+m|Zoll|Zölle|alfândega|B1
+f|Abfahrt|Abfahrten|partida|A2
+f|Ankunft|Ankünfte|chegada|A2
+f|Verspätung|Verspätungen|atraso|A2
+m|Anschluss|Anschlüsse|conexão|B1
+m|Flug|Flüge|voo|A1
+m|Reiseführer|Reiseführer|guia de viagem|A2
+f|Unterkunft|Unterkünfte|hospedagem|B1
+f|Jugendherberge|Jugendherbergen|albergue|A2
+f|Pension|Pensionen|pousada|A2
+f|Rezeption|Rezeptionen|recepção|A2
+n|Doppelzimmer|Doppelzimmer|quarto duplo|A1
+n|Einzelzimmer|Einzelzimmer|quarto individual|A1
+f|Aussicht|Aussichten|vista|B1
+f|Sehenswürdigkeit|Sehenswürdigkeiten|ponto turístico|A2
+n|Schloss|Schlösser|castelo, fechadura|A2
+m|Dom|Dome|catedral|B1
+m|Turm|Türme|torre|A2
+n|Denkmal|Denkmäler|monumento|B1
+f|Altstadt|Altstädte|centro histórico|A2
+m|Stadtplan|Stadtpläne|mapa da cidade|A1
+f|Landkarte|Landkarten|mapa|A2
+f|Ecke|Ecken|esquina, canto|A1
+f|Nähe|-|proximidade|A2
+f|Entfernung|Entfernungen|distância|B1
+f|Fußgängerzone|Fußgängerzonen|calçadão|A2
+m|Bürgersteig|Bürgersteige|calçada|B1
+f|Bibliothek|Bibliotheken|biblioteca|A2
+f|Galerie|Galerien|galeria|B1
+m|Zoo|Zoos|zoológico|A1
+n|Schwimmbad|Schwimmbäder|piscina pública|A1
+n|Stadion|Stadien|estádio|A2
+n|Kaufhaus|Kaufhäuser|loja de departamentos|A2
+m|Laden|Läden|loja|A2
+m|Kiosk|Kioske|banca|A2
+f|Metzgerei|Metzgereien|açougue|A2
+m|Flohmarkt|Flohmärkte|feira de usados|B1
+f|Kasse|Kassen|caixa (pagamento)|A1
+f|Quittung|Quittungen|recibo|A2
+m|Kassenbon|Kassenbons|cupom fiscal|B1
+m|Rabatt|Rabatte|desconto|B1
+n|Angebot|Angebote|oferta|A2
+f|Größe|Größen|tamanho|A1
+f|Qualität|Qualitäten|qualidade|B1
+f|Marke|Marken|marca, selo|B1
+f|Garantie|Garantien|garantia|B1
+f|Lieferung|Lieferungen|entrega|B1
+f|Bestellung|Bestellungen|pedido, encomenda|A2
+f|Schulter|Schultern|ombro|A2
+m|Ellenbogen|Ellenbogen|cotovelo|B1
+n|Knie|Knie|joelho|A2
+m|Zeh|Zehen|dedo do pé|A2
+f|Haut|Häute|pele|B1
+n|Blut|-|sangue|B1
+m|Knochen|Knochen|osso|B1
+m|Magen|Mägen|estômago|A2
+f|Lunge|Lungen|pulmão|B1
+f|Leber|Lebern|fígado|B1
+n|Gehirn|Gehirne|cérebro|B1
+f|Lippe|Lippen|lábio|A2
+f|Zunge|Zungen|língua (órgão)|A2
+f|Stirn|Stirnen|testa|B1
+f|Wange|Wangen|bochecha|B1
+n|Kinn|Kinne|queixo|B1
+m|Bart|Bärte|barba|A2
+m|Husten|-|tosse|A2
+m|Schnupfen|-|coriza|A2
+f|Grippe|Grippen|gripe|A2
+f|Allergie|Allergien|alergia|B1
+f|Verletzung|Verletzungen|ferimento|B1
+f|Wunde|Wunden|ferida|B1
+n|Pflaster|Pflaster|curativo|A2
+f|Spritze|Spritzen|injeção|B1
+f|Operation|Operationen|cirurgia|B1
+m|Patient|Patienten|paciente|A2|n
+m|Zahnarzt|Zahnärzte|dentista|A2
+f|Sprechstunde|Sprechstunden|horário de atendimento|A2
+f|Krankenkasse|Krankenkassen|plano de saúde|B1
+f|Krankmeldung|Krankmeldungen|atestado médico|B1
+f|Untersuchung|Untersuchungen|exame|B1
+m|Notarzt|Notärzte|médico de emergência|B1
+m|Krankenwagen|Krankenwagen|ambulância|A2
+f|Ernährung|-|alimentação|B1
+f|Diät|Diäten|dieta|B1
+m|Stress|-|estresse|A2
+m|Schlaf|-|sono|A2
+f|Müdigkeit|-|cansaço|B1
+f|Bluse|Blusen|blusa|A1
+m|Anzug|Anzüge|terno|A2
+f|Krawatte|Krawatten|gravata|A2
+m|Gürtel|Gürtel|cinto|A2
+m|Hut|Hüte|chapéu|A2
+m|Schal|Schals|cachecol|A2
+m|Handschuh|Handschuhe|luva|A2
+m|Stiefel|Stiefel|bota|A2
+f|Socke|Socken|meia|A1
+f|Unterwäsche|-|roupa íntima|B1
+m|Schlafanzug|Schlafanzüge|pijama|A2
+f|Jeans|Jeans|calça jeans|A1
+f|Mode|Moden|moda|A2
+m|Ring|Ringe|anel|A2
+f|Kette|Ketten|corrente, colar|B1
+m|Regenschirm|Regenschirme|guarda-chuva|A2
+f|Geldbörse|Geldbörsen|carteira|A2
+n|Portemonnaie|Portemonnaies|carteira|A2
+f|Natur|-|natureza|A2
+f|Landschaft|Landschaften|paisagem|B1
+n|Tal|Täler|vale|B1
+m|Hügel|Hügel|colina|B1
+f|Insel|Inseln|ilha|A2
+f|Küste|Küsten|costa, litoral|B1
+f|Wüste|Wüsten|deserto|B1
+m|Stein|Steine|pedra|A2
+m|Sand|-|areia|A2
+f|Erde|-|terra|A2
+f|Luft|-|ar|A2
+n|Feuer|Feuer|fogo|A2
+m|Mond|Monde|lua|A2
+m|Stern|Sterne|estrela|A2
+m|Planet|Planeten|planeta|B1|n
+n|Klima|Klimas|clima|B1
+f|Temperatur|Temperaturen|temperatura|A2
+m|Grad|Grade|grau|A2
+m|Nebel|Nebel|neblina|B1
+m|Sturm|Stürme|tempestade|B1
+f|Hitze|-|calor|A2
+f|Kälte|-|frio|A2
+f|Jahreszeit|Jahreszeiten|estação do ano|A2
+f|Pflanze|Pflanzen|planta|A2
+m|Strauch|Sträucher|arbusto|B2
+n|Gras|Gräser|grama|A2
+n|Blatt|Blätter|folha|A2
+f|Rose|Rosen|rosa|A2
+f|Wurzel|Wurzeln|raiz|B2
+m|Löwe|Löwen|leão|A2|n
+m|Bär|Bären|urso|A2|n
+m|Affe|Affen|macaco|A2|n
+m|Elefant|Elefanten|elefante|A2|n
+n|Schwein|Schweine|porco|A2
+n|Schaf|Schafe|ovelha|A2
+f|Ziege|Ziegen|cabra|B1
+n|Huhn|Hühner|galinha|A2
+f|Ente|Enten|pato|A2
+m|Hase|Hasen|lebre, coelho|A2|n
+n|Kaninchen|Kaninchen|coelho|A2
+f|Biene|Bienen|abelha|B1
+f|Fliege|Fliegen|mosca|B1
+f|Mücke|Mücken|mosquito|B1
+f|Spinne|Spinnen|aranha|B1
+f|Schlange|Schlangen|cobra, fila|B1
+m|Wolf|Wölfe|lobo|B1
+m|Fuchs|Füchse|raposa|B1
+m|Hai|Haie|tubarão|B1
+n|Insekt|Insekten|inseto|B1
+m|Umweltschutz|-|proteção ambiental|B1
+f|Energie|Energien|energia|B1
+m|Strom|-|eletricidade|A2
+n|Gas|Gase|gás|B1
+m|Abfall|Abfälle|resíduo|B1
+f|Verschmutzung|Verschmutzungen|poluição|B2
+m|Klimawandel|-|mudança climática|B1
+f|Bildung|-|educação, formação|B1
+f|Erziehung|-|educação (criação)|B2
+n|Semester|Semester|semestre|B1
+f|Vorlesung|Vorlesungen|aula (universidade)|B1
+m|Abschluss|Abschlüsse|diploma, conclusão|B1
+n|Diplom|Diplome|diploma|B1
+f|Wissenschaft|Wissenschaften|ciência|B1
+f|Mathematik|-|matemática|A2
+f|Kunst|Künste|arte|A2
+f|Literatur|Literaturen|literatura|B1
+f|Grammatik|Grammatiken|gramática|A2
+m|Wortschatz|-|vocabulário|B1
+f|Aussprache|Aussprachen|pronúncia|A2
+m|Fehler|Fehler|erro|A1
+f|Übung|Übungen|exercício|A1
+m|Test|Tests|teste|A1
+n|Wörterbuch|Wörterbücher|dicionário|A1
+f|Tafel|Tafeln|quadro (lousa)|A1
+m|Radiergummi|Radiergummis|borracha|A1
+n|Lineal|Lineale|régua|A2
+m|Ordner|Ordner|pasta (arquivo)|A2
+m|Zettel|Zettel|bilhete, papel|A2
+f|Unterschrift|Unterschriften|assinatura|A2
+n|Dokument|Dokumente|documento|B1
+m|Antrag|Anträge|requerimento|B1
+f|Genehmigung|Genehmigungen|autorização|B2
+f|Aufenthaltserlaubnis|Aufenthaltserlaubnisse|autorização de residência|B1
+f|Anmeldung|Anmeldungen|registro, inscrição|A2
+f|Steuer|Steuern|imposto|B1
+f|Gebühr|Gebühren|taxa|B1
+p|Kosten|Kosten|custos|A2
+m|Betrag|Beträge|valor (quantia)|B1
+f|Überweisung|Überweisungen|transferência|B1
+f|Kreditkarte|Kreditkarten|cartão de crédito|A2
+n|Bargeld|-|dinheiro em espécie|A2
+f|Münze|Münzen|moeda|A2
+m|Schein|Scheine|nota (dinheiro), certificado|A2
+m|Kredit|Kredite|empréstimo|B1
+p|Schulden|Schulden|dívidas|B1
+f|Abteilung|Abteilungen|departamento|B1
+f|Leitung|Leitungen|direção, linha|B2
+m|Erfolg|Erfolge|sucesso|B1
+m|Misserfolg|Misserfolge|fracasso|B2
+m|Gewinn|Gewinne|lucro, prêmio|B1
+m|Verlust|Verluste|perda|B1
+m|Umsatz|Umsätze|faturamento|B2
+f|Konkurrenz|-|concorrência|B2
+f|Branche|Branchen|setor|B2
+m|Arbeitsplatz|Arbeitsplätze|local de trabalho|A2
+f|Arbeitszeit|Arbeitszeiten|horário de trabalho|A2
+f|Überstunde|Überstunden|hora extra|B1
+f|Kündigung|Kündigungen|demissão, rescisão|B1
+m|Streik|Streiks|greve|B1
+f|Gewerkschaft|Gewerkschaften|sindicato|B2
+n|Praktikum|Praktika|estágio|A2
+f|Verantwortung|Verantwortungen|responsabilidade|B1
+f|Pflicht|Pflichten|dever|B1
+f|Regel|Regeln|regra|A2
+f|Ordnung|-|ordem|A2
+m|Zweck|Zwecke|finalidade|B2
+m|Vorteil|Vorteile|vantagem|B1
+m|Nachteil|Nachteile|desvantagem|B1
+f|Ansicht|Ansichten|ponto de vista|B1
+m|Standpunkt|Standpunkte|posição (opinião)|B2
+m|Vorschlag|Vorschläge|sugestão|B1
+f|Diskussion|Diskussionen|discussão|B1
+m|Streit|-|briga|B1
+m|Kompromiss|Kompromisse|meio-termo, acordo|B2
+f|Einigung|Einigungen|acordo|B2
+f|Vereinbarung|Vereinbarungen|acordo, combinação|B1
+f|Absicht|Absichten|intenção|B2
+m|Wunsch|Wünsche|desejo|A2
+f|Hoffnung|Hoffnungen|esperança|B1
+m|Traum|Träume|sonho|A2
+f|Sorge|Sorgen|preocupação|B1
+f|Freude|Freuden|alegria|B1
+f|Trauer|-|luto, tristeza|B2
+m|Ärger|-|irritação, problema|B1
+f|Wut|-|raiva|B1
+f|Überraschung|Überraschungen|surpresa|A2
+n|Gefühl|Gefühle|sentimento|A2
+f|Laune|Launen|humor (estado)|B1
+m|Humor|-|humor (graça)|B1
+n|Vertrauen|-|confiança|B1
+f|Geduld|-|paciência|B1
+m|Mut|-|coragem|B1
+f|Ehrlichkeit|-|honestidade|B2
+f|Freiheit|Freiheiten|liberdade|B1
+f|Gerechtigkeit|-|justiça|B2
+f|Gleichberechtigung|-|igualdade de direitos|C1
+f|Sicherheit|Sicherheiten|segurança|B1
+f|Gefahr|Gefahren|perigo|B1
+n|Risiko|Risiken|risco|B1
+f|Tatsache|Tatsachen|fato|B2
+f|Wahrheit|Wahrheiten|verdade|B1
+f|Lüge|Lügen|mentira|B1
+m|Beweis|Beweise|prova|B2
+f|Behauptung|Behauptungen|afirmação|B2
+f|Annahme|Annahmen|suposição|C1
+f|Erkenntnis|Erkenntnisse|constatação, conhecimento|C1
+f|Bedeutung|Bedeutungen|significado|B1
+m|Begriff|Begriffe|conceito|B2
+m|Inhalt|Inhalte|conteúdo|B1
+f|Form|Formen|forma|B1
+m|Teil|Teile|parte|A2
+f|Menge|Mengen|quantidade|B1
+f|Anzahl|-|número, quantidade|B2
+m|Durchschnitt|Durchschnitte|média|B2
+f|Mehrheit|Mehrheiten|maioria|B2
+f|Minderheit|Minderheiten|minoria|C1
+f|Bevölkerung|Bevölkerungen|população|B2
+f|Kultur|Kulturen|cultura|B1
+f|Tradition|Traditionen|tradição|B1
+f|Religion|Religionen|religião|B1
+f|Demokratie|Demokratien|democracia|B2
+f|Wahl|Wahlen|eleição, escolha|B1
+f|Partei|Parteien|partido|B2
+m|Staat|Staaten|estado (país)|B2
+n|Bundesland|Bundesländer|estado federado|B1
+f|Verwaltung|Verwaltungen|administração|C1
+m|Bürgermeister|Bürgermeister|prefeito|B1
+p|Medien|Medien|mídia|B1
+f|Sendung|Sendungen|programa (TV, rádio)|A2
+m|Sender|Sender|emissora|B1
+f|Werbung|-|propaganda|A2
+m|Artikel|Artikel|artigo|B1
+f|Zeitschrift|Zeitschriften|revista|A2
+m|Roman|Romane|romance|B1
+n|Gedicht|Gedichte|poema|B1
+m|Autor|Autoren|autor|B1
+f|Ausstellung|Ausstellungen|exposição|B1
+n|Konzert|Konzerte|show, concerto|A2
+f|Veranstaltung|Veranstaltungen|evento|B1
+f|Eintrittskarte|Eintrittskarten|ingresso|A2
+m|Eintritt|Eintritte|entrada (preço)|A2
+f|Mannschaft|Mannschaften|time, equipe|A2
+m|Verein|Vereine|clube, associação|A2
+n|Training|Trainings|treino|A2
+m|Sieg|Siege|vitória|B1
+f|Niederlage|Niederlagen|derrota|B1
+n|Tor|Tore|gol, portão|A2
+m|Ball|Bälle|bola|A1
+m|Spieler|Spieler|jogador|A2
+f|Gitarre|Gitarren|violão|A2
+n|Klavier|Klaviere|piano|A2
+n|Instrument|Instrumente|instrumento|B1
+m|Augenblick|Augenblicke|instante|B1
+m|Moment|Momente|momento|A2
+m|Zeitpunkt|Zeitpunkte|momento (ponto no tempo)|B2
+m|Zeitraum|Zeiträume|período|B2
+f|Frist|Fristen|prazo|B1
+n|Jahrhundert|Jahrhunderte|século|B1
+n|Jahrzehnt|Jahrzehnte|década|B2
+f|Epoche|Epochen|época|C1
+f|Kindheit|-|infância|B1
+f|Jugend|-|juventude|B1
+n|Alter|Alter|idade, velhice|A2
+f|Geburt|Geburten|nascimento|B1
+f|Rente|Renten|aposentadoria|B1
+m|Ruhestand|-|aposentadoria (condição)|C1
+m|Alltag|-|cotidiano|B1
+f|Gewohnheit|Gewohnheiten|hábito|B1
+f|Erinnerung|Erinnerungen|lembrança|B1
+n|Erlebnis|Erlebnisse|vivência|B1
+n|Abenteuer|Abenteuer|aventura|B1
+f|Gelegenheit|Gelegenheiten|oportunidade|B1
+f|Chance|Chancen|chance|B1
+n|Schicksal|Schicksale|destino|C1
+m|Zufall|Zufälle|acaso|B2
+f|Absage|Absagen|cancelamento, recusa|B1
+f|Zusage|Zusagen|confirmação|B1
+f|Einladung|Einladungen|convite|A2
+f|Verabredung|Verabredungen|encontro marcado|A2
+m|Treffpunkt|Treffpunkte|ponto de encontro|A2
+f|Entschuldigung|Entschuldigungen|desculpa|A1
+m|Dank|-|agradecimento|A2
+m|Gruß|Grüße|saudação|A1
+m|Glückwunsch|Glückwünsche|felicitação|A2
+f|Feier|Feiern|festa, comemoração|A2
+n|Weihnachten|-|Natal|A1
+n|Ostern|-|Páscoa|A1
+n|Silvester|-|réveillon|A2
+m|Feiertag|Feiertage|feriado|A2
+m|Kalender|Kalender|calendário|A1
+m|Plan|Pläne|plano|A2
+n|Projekt|Projekte|projeto|B1
+f|Planung|Planungen|planejamento|B1
+f|Vorbereitung|Vorbereitungen|preparação|B1
+m|Vortrag|Vorträge|palestra|B1
+f|Präsentation|Präsentationen|apresentação|B1
+m|Bericht|Berichte|relatório|B1
+f|Statistik|Statistiken|estatística|B2
+f|Tabelle|Tabellen|tabela|A2
+f|Grafik|Grafiken|gráfico|B1
+f|Umfrage|Umfragen|pesquisa (de opinião)|B2
+f|Studie|Studien|estudo|B2
+m|Experte|Experten|especialista|B2|n
+f|Theorie|Theorien|teoria|B2
+f|Methode|Methoden|método|B2
+n|System|Systeme|sistema|B1
+f|Struktur|Strukturen|estrutura|B2
+f|Technik|Techniken|técnica, tecnologia|B1
+f|Technologie|Technologien|tecnologia|B2
+f|Erfindung|Erfindungen|invenção|B1
+f|Digitalisierung|-|digitalização|C1
+f|Globalisierung|-|globalização|C1
+f|Nachhaltigkeit|-|sustentabilidade|C1
+m|Wohlstand|-|prosperidade|C1
+f|Armut|-|pobreza|B2
+m|Reichtum|Reichtümer|riqueza|B2
+f|Arbeitslosigkeit|-|desemprego|B2
+f|Integration|-|integração|B1
+f|Migration|-|migração|B2
+m|Flüchtling|Flüchtlinge|refugiado|B1
+f|Herkunft|-|origem|B1
+f|Muttersprache|Muttersprachen|língua materna|A2
+f|Fremdsprache|Fremdsprachen|língua estrangeira|A2
+m|Dialekt|Dialekte|dialeto|B1
+m|Akzent|Akzente|sotaque|B1
+f|Übersetzung|Übersetzungen|tradução|B1
+m|Dolmetscher|Dolmetscher|intérprete|B2
+f|Kommunikation|-|comunicação|B1
+n|Gespräch|Gespräche|conversa|A2
+f|Unterhaltung|Unterhaltungen|conversa, entretenimento|B1
+m|Anruf|Anrufe|chamada (telefone)|A2
+m|Anrufbeantworter|Anrufbeantworter|secretária eletrônica|A2
+f|Verbindung|Verbindungen|conexão, ligação|B1
+n|Netz|Netze|rede|B1
+f|Rede|Reden|discurso|B2
 `;
