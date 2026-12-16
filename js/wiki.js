@@ -6,10 +6,10 @@ const Wiki = (() => {
 
   function cacheGet(k) {
     if (mem[k]) return mem[k];
-    try { const v = JSON.parse(localStorage.getItem('wk2:' + k)); if (v && Date.now() - v.t < TTL) return (mem[k] = v.d); } catch (e) {}
+    try { const v = JSON.parse(localStorage.getItem('wk3:' + k)); if (v && Date.now() - v.t < TTL) return (mem[k] = v.d); } catch (e) {}
     return undefined;
   }
-  function cacheSet(k, d) { mem[k] = d; try { localStorage.setItem('wk2:' + k, JSON.stringify({t: Date.now(), d})); } catch (e) {} }
+  function cacheSet(k, d) { mem[k] = d; try { localStorage.setItem('wk3:' + k, JSON.stringify({t: Date.now(), d})); } catch (e) {} }
 
   async function wikitext(title) {
     const c = cacheGet(title);
@@ -50,6 +50,7 @@ const Wiki = (() => {
       };
     }
     out.preps = preps(sec);
+    out.pt = [...new Set([...sec.matchAll(/\{\{Ü\|pt\|([^}|]+)/g)].map(m => m[1].trim()))].slice(0, 4).join(', ');
     const n = sec.match(/\{\{Deutsch (?:Substantiv|Nachname|Toponym) Übersicht[^\n]*([\s\S]*?)\n\}\}/);
     if (n) {
       const t = n[1];

@@ -111,6 +111,8 @@ select.input{font-size:16px}
 /* verbo */
 .vhead{display:flex;align-items:flex-start;gap:8px}
 .vhead h2{margin:0;font-size:30px}
+.vpt{margin:2px 0 0;font-size:18px;color:var(--brand);font-weight:600}
+.vpt:empty{display:none}
 .stamm{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
 .stamm span{padding:6px 10px;border-radius:10px;background:color-mix(in srgb,var(--brand) 11%,var(--card));font-weight:650;font-size:15px}
 .star[aria-pressed=true]{color:var(--accent)}

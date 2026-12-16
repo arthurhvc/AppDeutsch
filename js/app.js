@@ -3,7 +3,7 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-const APP_VERSION = '1.2.2';
+const APP_VERSION = '1.2.3';
 const LVLS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const store = {
   get(k, d) { try { const v = localStorage.getItem('app.' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -282,6 +282,7 @@ function renderVerb(input, box) {
   box.innerHTML = `
    <div class="card">
     <div class="vhead"><h2 class="grow">${esc(r.inf)}</h2>${sayBtn(r.inf, r.inf.replace(/^sich /, ''))}${starBtn(id)}</div>
+    <p class="vpt" id="vpt">${r.pt ? esc(r.pt) : ''}</p>
     <div class="row" style="margin-top:6px">${lvlBadge(r.lvl)} ${verbBadges(r)} <span class="badge">${auxTxt}${r.auxAlt ? ' · ' + t('auxBoth') + ' ' + (r.auxAlt === 's' ? 'sein' : 'haben') : ''}</span></div>
     <div class="stamm" aria-label="${t('stamm')}">${r.stamm.map(s => `<span>${esc(s)}</span>`).join('')}</div>
     ${r.conf === 'wiktionary' ? `<p class="small mute">✓ ${t('fromWiki')}</p>` : ''}
@@ -304,7 +305,7 @@ function renderVerb(input, box) {
     msg.textContent = ' ' + t('loadingWiki');
     try {
       const d = await Wiki.wikitext(r.inf.replace(/^sich /, ''));
-      if (d && d.verb && d.verb.prt) { wikiVerb[key] = Conj.fromWiki(input, d.verb); wikiVerb[key].preps = d.preps; renderVerb(input, box); }
+      if (d && d.verb && d.verb.prt) { wikiVerb[key] = Conj.fromWiki(input, d.verb); wikiVerb[key].preps = d.preps; if (d.pt) wikiVerb[key].pt = d.pt + ' (Wiktionary)'; renderVerb(input, box); }
       else if (d && d.preps && d.preps.length) { $('#vprep', box).innerHTML = prepHTML(r.inf, d.preps); msg.textContent = ' ' + t('notFoundWiki'); }
       else msg.textContent = ' ' + t('notFoundWiki');
     } catch (e) { msg.textContent = ' ' + t('offlineWiki'); }
@@ -313,7 +314,11 @@ function renderVerb(input, box) {
   else if (S.online && navigator.onLine) {
     const vp = $('#vprep', box);
     vp.insertAdjacentHTML('beforeend', `<p class="small mute" id="prepLoad">${t('loadingWiki')}</p>`);
-    Wiki.wikitext(r.inf.replace(/^sich /, '')).then(d => { if (vp.isConnected) vp.innerHTML = prepHTML(r.inf, d && d.preps); })
+    Wiki.wikitext(r.inf.replace(/^sich /, '')).then(d => {
+      if (!vp.isConnected) return;
+      vp.innerHTML = prepHTML(r.inf, d && d.preps);
+      const pe = $('#vpt', box); if (pe && !r.pt && d && d.pt) pe.innerHTML = `${esc(d.pt)} <span class="small mute">(Wiktionary)</span>`;
+    })
       .catch(() => { const l = $('#prepLoad', box); if (l) l.remove(); });
   }
 }
@@ -466,7 +471,7 @@ function openSettings() {
   const sv = $('#sVoice'); if (sv) sv.onchange = e => { S.voice = e.target.value; saveS(); };
   $('#sTest').onclick = () => { if (!Wiki.speak('Guten Tag! Wie geht es dir?', {voice: S.voice, rate: S.rate})) toast(t('noAudio')); };
   $('#sReset').onclick = () => { srs = {}; saveSrs(); toast(t('done')); };
-  $('#sCache').onclick = () => { try { Object.keys(localStorage).filter(k => /^wk2?:/.test(k)).forEach(k => localStorage.removeItem(k)); } catch (e) {} toast(t('done')); };
+  $('#sCache').onclick = () => { try { Object.keys(localStorage).filter(k => /^wk\d?:/.test(k)).forEach(k => localStorage.removeItem(k)); } catch (e) {} toast(t('done')); };
   $('#sUpd').onclick = async () => {
     const m = $('#sUpdMsg');
     if (!navigator.onLine || !('serviceWorker' in navigator)) { m.textContent = t('offlineWiki'); return; }
