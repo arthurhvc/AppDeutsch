@@ -1,5 +1,5 @@
 /* Service worker: guarda o app para funcionar offline. Mude VERSION ao publicar uma atualização. */
-const VERSION = 'deutsch-v1.2.3';
+const VERSION = 'deutsch-v1.2.4';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'css/style.css',
   'js/data-verbs.js', 'js/data-nouns.js', 'js/data-grammar.js', 'js/conj.js', 'js/decl.js', 'js/wiki.js', 'js/app.js',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
