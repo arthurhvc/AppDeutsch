@@ -3,6 +3,7 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+const APP_VERSION = '1.2.2';
 const LVLS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const store = {
   get(k, d) { try { const v = localStorage.getItem('app.' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
@@ -50,7 +51,7 @@ const T = {
     about: 'Sobre', aboutTxt: 'Dados online: Wiktionary (de.wiktionary.org), licença CC BY-SA 4.0. Pronúncias: Wikimedia Commons, licença indicada em cada arquivo. Funciona offline depois da primeira abertura.',
     install: 'Instalar o app', installed: 'App instalado',
     fc: 'Flashcards', quiz: 'Quiz', deckVerb: 'Verbos', deckNoun: 'Substantivos', deckFav: 'Favoritos',
-    dirDe: 'Alemão → Português', undo: 'Voltar', prevAns: 'Você tinha marcado', fcMore: 'Mais cards', fcSize: 'Cards por sessão de flashcards', fcSizeS: 'Revisões pendentes entram primeiro', allCards: 'Todos', dirPt: 'Português → Alemão', tapFlip: 'Toque para virar', again: 'Errei', hard: 'Difícil', good: 'Acertei',
+    dirDe: 'Alemão → Português', version: 'Versão', checkUpd: 'Procurar atualização', updChecking: 'Verificando…', updFound: 'Atualizando para a versão', updNone: 'Você já tem a versão mais recente.', undo: 'Voltar', prevAns: 'Você tinha marcado', fcMore: 'Mais cards', fcSize: 'Cards por sessão de flashcards', fcSizeS: 'Revisões pendentes entram primeiro', allCards: 'Todos', dirPt: 'Português → Alemão', tapFlip: 'Toque para virar', again: 'Errei', hard: 'Difícil', good: 'Acertei',
     sNew: 'novos', sDue: 'para revisar', sKnown: 'dominados', fcDone: 'Nada para revisar agora. Volte amanhã ou mude o baralho.', fcEmpty: 'Este baralho está vazio. Marque palavras com ★ para criar seus favoritos.',
     qGender: 'Artigo', qCase: 'Casos', qAdj: 'Adjetivos', qConj: 'Conjugação', qPerf: 'Perfekt',
     qStart: 'Começar', qNext: 'Próxima', qAgain: 'Nova rodada', qScore: 'Você acertou', qOf: 'de',
@@ -86,7 +87,7 @@ const T = {
     about: 'Über', aboutTxt: 'Online-Daten: Wiktionary (de.wiktionary.org), Lizenz CC BY-SA 4.0. Aussprache: Wikimedia Commons, Lizenz je Datei. Funktioniert nach dem ersten Öffnen offline.',
     install: 'App installieren', installed: 'App installiert',
     fc: 'Karteikarten', quiz: 'Quiz', deckVerb: 'Verben', deckNoun: 'Nomen', deckFav: 'Favoriten',
-    dirDe: 'Deutsch → Portugiesisch', undo: 'Zurück', prevAns: 'Vorher markiert', fcMore: 'Weitere Karten', fcSize: 'Karten pro Lerneinheit', fcSizeS: 'Fällige Wiederholungen kommen zuerst', allCards: 'Alle', dirPt: 'Portugiesisch → Deutsch', tapFlip: 'Zum Umdrehen tippen', again: 'Falsch', hard: 'Schwer', good: 'Gewusst',
+    dirDe: 'Deutsch → Portugiesisch', version: 'Version', checkUpd: 'Nach Updates suchen', updChecking: 'Wird geprüft…', updFound: 'Update auf Version', updNone: 'Du hast die neueste Version.', undo: 'Zurück', prevAns: 'Vorher markiert', fcMore: 'Weitere Karten', fcSize: 'Karten pro Lerneinheit', fcSizeS: 'Fällige Wiederholungen kommen zuerst', allCards: 'Alle', dirPt: 'Portugiesisch → Deutsch', tapFlip: 'Zum Umdrehen tippen', again: 'Falsch', hard: 'Schwer', good: 'Gewusst',
     sNew: 'neu', sDue: 'fällig', sKnown: 'gelernt', fcDone: 'Gerade nichts fällig. Komm morgen wieder oder wechsle den Stapel.', fcEmpty: 'Dieser Stapel ist leer. Markiere Wörter mit ★.',
     qGender: 'Artikel', qCase: 'Fälle', qAdj: 'Adjektive', qConj: 'Konjugation', qPerf: 'Perfekt',
     qStart: 'Start', qNext: 'Weiter', qAgain: 'Neue Runde', qScore: 'Richtig:', qOf: 'von',
@@ -447,7 +448,7 @@ function openSettings() {
    ${installEvt ? `<div class="set"><button class="btn pri" id="sInstall">${t('install')}</button></div>` : ''}
    <h3>${t('data')}</h3>
    <div class="row"><button class="btn small" id="sReset">${t('resetFc')}</button><button class="btn small" id="sCache">${t('clearCache')}</button></div>
-   <h3>${t('about')}</h3><p class="small mute">${t('aboutTxt')}</p><p class="small mute">v1.2 · ${Conj.LIST.length} verbos · ${Decl.NOUNS.length} substantivos</p>`);
+   <h3>${t('about')}</h3><p class="small mute">${t('aboutTxt')}</p><p class="small mute">${t('version')} ${APP_VERSION} · ${Conj.LIST.length} verbos · ${Decl.NOUNS.length} substantivos</p><button class="btn small" id="sUpd">${t('checkUpd')}</button> <span class="small mute" id="sUpdMsg"></span>`);
   const body = $('#sheetBody');
   body.onclick = e => {
     const b = e.target.closest('[data-seg] [data-v]');
@@ -466,6 +467,21 @@ function openSettings() {
   $('#sTest').onclick = () => { if (!Wiki.speak('Guten Tag! Wie geht es dir?', {voice: S.voice, rate: S.rate})) toast(t('noAudio')); };
   $('#sReset').onclick = () => { srs = {}; saveSrs(); toast(t('done')); };
   $('#sCache').onclick = () => { try { Object.keys(localStorage).filter(k => /^wk2?:/.test(k)).forEach(k => localStorage.removeItem(k)); } catch (e) {} toast(t('done')); };
+  $('#sUpd').onclick = async () => {
+    const m = $('#sUpdMsg');
+    if (!navigator.onLine || !('serviceWorker' in navigator)) { m.textContent = t('offlineWiki'); return; }
+    m.textContent = t('updChecking');
+    try {
+      const r = await fetch('sw.js?t=' + Date.now(), {cache: 'no-store'}).then(x => x.text());
+      const v = (r.match(/deutsch-v([\d.]+)/) || [])[1];
+      if (v && v !== APP_VERSION) {
+        m.textContent = t('updFound') + ' ' + v + '…';
+        const reg = await navigator.serviceWorker.getRegistration();
+        if (reg) await reg.update();
+        setTimeout(() => location.reload(), 2500);
+      } else m.textContent = t('updNone');
+    } catch (e) { m.textContent = t('offlineWiki'); }
+  };
   const si = $('#sInstall'); if (si) si.onclick = async () => { installEvt.prompt(); await installEvt.userChoice; installEvt = null; closeSheet(); };
 }
 
