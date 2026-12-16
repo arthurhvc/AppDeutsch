@@ -23,7 +23,7 @@ Configurações → Acessibilidade → Saída de texto para fala → mecanismo d
 
 ## Atualizar o app depois
 
-Substitua os arquivos no GitHub e mude a linha `const VERSION = 'deutsch-v1.2.4';` no `sw.js` (por exemplo para `v1.2.5`). O app procura a versão nova sozinho ao ser aberto (ou ao voltar para ele) com internet e recarrega automaticamente.
+Substitua os arquivos no GitHub e mude a linha `const VERSION = 'deutsch-v1.2.5';` no `sw.js` (por exemplo para `v1.2.6`). O app procura a versão nova sozinho ao ser aberto (ou ao voltar para ele) com internet e recarrega automaticamente.
 
 ## Fontes
 

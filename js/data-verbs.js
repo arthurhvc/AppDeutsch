@@ -789,4 +789,14 @@ schwingen|balançar|B2||schwang|geschwungen|h|schwänge|
 weichen|ceder, desviar|C1||wich|gewichen|s|wiche|
 schreiten|caminhar a passos|C1||schritt|geschritten|s|schritte|
 emp~fangen|receber, recepcionar|B1||||h
+sich aus+wirken|ter efeito|B2
+sich eignen|ser adequado|B2
+sich engagieren|engajar-se|B2
+sich be~mühen|esforçar-se|B1
+sich er~kundigen|informar-se|B1
+sich ent~schließen|decidir-se|B2||||h
+neigen|tender, inclinar|B2
+sich wehren|defender-se|B2
+sich sehnen|ter saudade, ansiar|B2
+sich fürchten|ter medo|B1
 `;

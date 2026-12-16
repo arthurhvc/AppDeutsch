@@ -3,7 +3,7 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
-const APP_VERSION = '1.2.4';
+const APP_VERSION = '1.2.5';
 const LVLS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const store = {
   get(k, d) { try { const v = localStorage.getItem('app.' + k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
